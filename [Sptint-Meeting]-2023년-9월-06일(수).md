@@ -22,6 +22,9 @@
 
 ![2023-09-07_14-06-17](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/105577805/9181d19b-0ff2-4df1-894b-2cda9e6fa162)
 
+## [issue] pocketbase 작업물 병합 및 pockethost 업로드
+
+[[🚑 문제 해결](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%F0%9F%9A%91-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)]
 
 ## 다음 안건
 
