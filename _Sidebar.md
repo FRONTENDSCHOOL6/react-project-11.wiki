@@ -6,7 +6,7 @@
 * [커밋 컨벤션 Commit Convention](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%F0%9F%A7%A9-Commit-convention)
 
 ## 🚑 issue
-* [pocketbase 데이터 병합과 pockethost upload](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%F0%9F%9A%91-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
+* [pocketbase 데이터 병합과 pockethost 데이터 이관](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%F0%9F%9A%91-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0)
 
 ## 🌟 Sprint Meeting
 * [2023년 8월 30일(수)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-8%EC%9B%94-30%EC%9D%BC(%EC%88%98))
