@@ -34,7 +34,7 @@
 <br/>
 
 ### 🐻‍❄️김다인
-- Account 페이지 Header 구현
+- account 브랜치 생성
 - Account 페이지 전체 레이아웃 구현
 
 <br/>
