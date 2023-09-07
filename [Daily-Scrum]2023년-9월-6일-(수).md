@@ -38,7 +38,6 @@
 
 
 ### ⚙️ 회의 내용
-<br>
 
 * [[Sptint Meeting] 2023년 9월 06일(수)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-06%EC%9D%BC(%EC%88%98%1D))
 
