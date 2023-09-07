@@ -7,14 +7,16 @@
         - [데이터 모델링 (feat. ERD)](https://velog.io/@mon99745/%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81-feat.-ERD)
     
         - [📋 데이터 모델링 개념 & ERD 다이어그램 작성 💯 총정리](https://inpa.tistory.com/entry/DB-%F0%9F%93%9A-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8D%B8%EB%A7%81-1N-%EA%B4%80%EA%B3%84-%F0%9F%93%88-ERD-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
-    
+
+<br>
+  
 ## ERD 작성하기
 
 - 작업 페이지 ([링크](https://app.diagrams.net/#G1DDkYGZQnJotee6cLi48OYVfC_S6gxoIu))
 
 ![TAING drawio](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/105577805/f470119c-5b3b-4ffe-897e-8cea30efa10b)
 
-
+<br>
 
 ## 데이터 베이스 구성 - 파트 나누기
 
@@ -33,6 +35,7 @@ TV 프로그램의 장르 5개씩 각자 맡아서 데이터 구성 작업하기
     - 김다인 : 드라마, 예능, 해외시리즈, 애니메이션, 로맨스, 코미디  
     - 이송엽 : 스릴러, 미스터리, 모험, 액션, 판타지, 무협
         
+<br>
 
 ## 반응형 구현 여부
 
@@ -52,6 +55,7 @@ TV 프로그램의 장르 5개씩 각자 맡아서 데이터 구성 작업하기
     
 ![Untitled](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/105577805/1b0dc25f-7a11-4bdb-9c42-4993c02ddb48)
 
+<br>
 
 ## 다음 안건
 
