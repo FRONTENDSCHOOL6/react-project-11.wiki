@@ -21,7 +21,7 @@
 
 ### 🤝 공통
 
-- **각자 작업한 pocketbase 데이터 합친 후 pockethost에 업로드**
+- **각자 작업한 pocketbase 데이터를 합친 후 pockethost에 업로드**
   - 🔜 TV프로그램, 영화 데이터를 맡은 장르별로 10개씩 추가
   - 🚨 issue 발생!
     - pocketbase에서 각자 작업한 데이터 합치는 방법 탐색
