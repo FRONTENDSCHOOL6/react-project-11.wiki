@@ -1,8 +1,9 @@
 ## 📢 공지사항
 
 ### 하루의 시작과 끝은 Daily Scrum🧑‍💻 과 함께!
-- **wiki** 작성
-- **project, issue** 작성 & close
+- **📝 wiki** 작성
+- **🌈 project, 🔥 issue** 작성 & close
+
 
 <br>
 <br>
