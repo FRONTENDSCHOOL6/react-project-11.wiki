@@ -1,45 +1,50 @@
-### 📢 공지사항
-<br>
+## 📢 공지사항
 
-**매일 아침 9시부터 9시30분까지 30분간 데일리 스크럼 진행**
-
-<br>
-<br>
-
-### 🗓️ todo
-
-
-<br>
-
-- [ ] pockethost에 데이터 쌓기(TV프로그램)
-  - [ ] pockethost에 TV프로그램 데이터 맡은 장르별로 10개씩 추가
-  - 강수현:
-![image](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/103430498/63679138-5fb8-49a9-8d41-4250eeb43ecc)
-  - 김다인: 
-![image](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/103430498/dc512686-b897-41f3-ba1f-814caad61185)
-  - 유동균: 
-![image](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/103430498/08907d1a-8589-4c20-9808-2789eef786ef)
-  - 이송엽: 
-![image](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/103430498/9f5d1e21-bb57-4071-be73-a15bfe28721c)
-
-- [ ] pockethost에 데이터 쌓기(영화)
-  - [ ] pockethost에 영화 데이터 맡은 장르별로 10개씩 추가
-  - [ ] 영화 데이터 10개씩 더 추가해서 20개 추가
-
-![2023-09-07_14-06-17](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/105577805/9181d19b-0ff2-4df1-894b-2cda9e6fa162)
-
-- [ ] 개발 환경 셋팅하기
-  - [ ] git clone 하기
-
+### 하루의 시작과 끝은 Daily Scrum🧑‍💻 과 함께!
+- **📝 wiki** 작성
+- **🌈 project, 🔥 issue** 작성 & close
 
 <br>
 <br>
 
+## 📝 Daily Scrum 작성법
+- 할 일
+- ✅ 한 일
+- 🔜 진행중
+- ❌ 취소
+- 🚨 왜 작동을 안할까..
 
-### ⚙️ 회의 내용
+<br>
+<br>
+
+## 🗓️ todo
+
+### 🤝 공통
+
+- **pockethost에 데이터 쌓기**
+  - ✅ TV프로그램, 영화 데이터를 맡은 장르별로 10개씩 추가
+  - ✅ 영화 데이터는 10개씩 더 추가해서 장르별로 총 20개 구성
+
+- **개발 환경 셋팅하기**
+  - ✅ git clone 하기
+  - ✅ 폴더 구성 정하기
+
+- **깃헙 정돈하기**
+  - 프로젝트 1일차 ~ 5일차 마일스톤 생성
+  - 프로젝트 1일차 ~ 5일차 진행했던 이슈 작성
+  - wiki 정돈
+
+
+<br>
 <br>
 
 
+## ⚙️ 회의 내용
 
-### 🤙 건의사항
+* [[Sptint Meeting] 2023년 9월 07일(목)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-07%EC%9D%BC(%EB%AA%A9))
+
+<br>
+<br>
+
+## 🤙 건의사항
 <br>
