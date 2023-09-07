@@ -1,5 +1,6 @@
+[🦁 멋쟁이 사자처럼 프론트엔드 스쿨 6기🦁] - React 프로젝트 11조
+# <img width="66" alt="2023-09-08_00-08-31" src="https://github.com/FRONTENDSCHOOL6/react-project-11/assets/105577805/94e456ed-3cd9-4a77-bc43-3dff90e8a571" width="10px"> 갓동균께 십일조 내조                                                        
 
-# 🦁 멋쟁이 사자처럼 프론트엔드 스쿨 6기 - React 프로잭트 11조 🦁                                                           
 
 
 [배포 사이트](#) <br>
