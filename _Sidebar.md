@@ -12,6 +12,7 @@
 * [2023년 8월 30일(수)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-8%EC%9B%94-30%EC%9D%BC(%EC%88%98))
 * [2023년 9월 04일(월)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-04%EC%9D%BC(%EC%9B%94))
 * [2023년 9월 05일(화) - 기획발표 피드백](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-05%EC%9D%BC(%ED%99%94%1D)-%E2%80%90-%EA%B8%B0%ED%9A%8D%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1)
+* [2023년 9월 06일(수)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-06%EC%9D%BC(%EC%88%98%1D))
 
 ## ✔️ Daily Scrum
 * [2023년 9월 04일(월)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/2023%EB%85%84-9%EC%9B%94-4%EC%9D%BC-(%EC%9B%94))
