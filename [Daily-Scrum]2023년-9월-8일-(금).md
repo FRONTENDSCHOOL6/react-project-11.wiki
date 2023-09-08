@@ -23,8 +23,9 @@
 <br>
 
 ### 🤝공통
-- CSS reset, global 생성 및 적용
-- 
+- ✅ 공용 CSS 생성 및 적용
+- ✅ prop-types 설치 및 prop 타입 작성
+- ✅ commit 템플릿 추가
 
 <br/>
 
@@ -34,10 +35,13 @@
 <br/>
 
 ### 🐻‍❄️김다인
-- account 브랜치 생성
-- UserTitle 컴포넌트 구현
-- UserMain 레이아웃 구현
-- Account 페이지 구현
+- ✅ account 브랜치 생성
+- ✅ 프로젝트 초기 설정 : vite 기본 파일 삭제
+- ✅ UserTitle 컴포넌트 구현
+- ✅ UserInfo 컴포넌트 구현
+- ✅ UserMain 레이아웃 컴포넌트 구현
+- ✅ Account page 배경 애니메이션 및 레이아웃 구현
+- ✅ User page 레이아웃 컴포넌트 구현
 
 <br/>
 
