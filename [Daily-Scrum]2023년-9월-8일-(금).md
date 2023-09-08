@@ -23,7 +23,7 @@
 <br>
 
 ### 🤝공통
-- 
+- CSS reset, global 생성 및 적용
 - 
 
 <br/>
