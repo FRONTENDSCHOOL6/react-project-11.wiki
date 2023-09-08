@@ -29,7 +29,7 @@
 <br/>
 
 ### 🐷강수현
--
+- Subpage Main content 레이아웃 구현
 - 
 
 <br/>
@@ -47,8 +47,8 @@
 <br/>
 
 ### 🐻이송엽
--component 브랜치 생성
--버튼 component 구현 및 헤더 구현
+-
+-
 
 
 
