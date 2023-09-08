@@ -41,7 +41,7 @@
 - ✅ UserInfo 컴포넌트 구현
 - ✅ UserMain 레이아웃 컴포넌트 구현
 - ✅ Account page 배경 애니메이션 및 레이아웃 구현
-- ✅ User page 레이아웃 컴포넌트 구현
+- 🔜 User page 레이아웃 컴포넌트 구현
 
 <br/>
 
