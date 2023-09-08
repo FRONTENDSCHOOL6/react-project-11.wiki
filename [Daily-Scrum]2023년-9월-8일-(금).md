@@ -46,7 +46,7 @@
 <br/>
 
 ### 🐻이송엽
-- Component 브랜치 생성
+- component 브랜치 생성
 - Account 페이지 헤더 구현
 - 버튼 Component 구현
 
