@@ -35,7 +35,9 @@
 
 ### 🐻‍❄️김다인
 - account 브랜치 생성
-- Account 페이지 전체 레이아웃 구현
+- UserTitle 컴포넌트 구현
+- UserMain 레이아웃 구현
+- Account 페이지 구현
 
 <br/>
 
