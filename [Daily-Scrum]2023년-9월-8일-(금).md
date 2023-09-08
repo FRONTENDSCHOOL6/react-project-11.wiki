@@ -30,7 +30,6 @@
 
 ### 🐷강수현
 - Subpage Main content 레이아웃 구현
-- 
 
 <br/>
 
