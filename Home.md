@@ -16,6 +16,6 @@
 
 |[강수현](https://github.com/createvalue-kangsh)|[김다인](https://github.com/kimInDa)|[유동균(L)](https://github.com/ryudg)|[이송엽](https://github.com/summer787)|
 |---|---|---|---|
-|![강수현 프로필 사진](https://avatars.githubusercontent.com/u/128280528?v=4)|![김다인 프로필 사진](https://avatars.githubusercontent.com/u/105577805?v=4)|![유동균 프로필 사진](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/105577805/46aa5b57-0ec6-4ca2-8de6-bae23d3b277d)|![이송엽 프로필 사진](https://avatars.githubusercontent.com/u/90172574?v=4)|
+|![강수현 프로필 사진](https://avatars.githubusercontent.com/u/128280528?v=4)|![김다인 프로필 사진](https://avatars.githubusercontent.com/u/105577805?v=4)|![유동균 프로필 사진](https://avatars.githubusercontent.com/u/103430498?v=4)|![이송엽 프로필 사진](https://avatars.githubusercontent.com/u/90172574?v=4)|
 
 
