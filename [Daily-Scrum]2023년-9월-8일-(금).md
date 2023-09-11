@@ -46,8 +46,10 @@
 <br/>
 
 ### 🧞‍♂️유동균
-- header 및 footer 구현
-- 메인 페이지 캐러셀 구현
+- ✅ 공통 header 구현
+  - ✅ react-router-dom을 이용한 페이지 이동
+- 🔜 공통 footer 구현
+
 
 <br/>
 
