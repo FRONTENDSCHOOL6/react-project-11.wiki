@@ -23,7 +23,8 @@
 
 ### 🤝공통
 - 공통 CSS(global.css) 폰트사이즈 값을 rem 단위로 수정하기
-- 
+- (User 팀) Account 페이지 작업물 merge 하기
+- (User 팀) TVING ID 로그인 페이지 작업 논의하기
 
 <br/>
 
