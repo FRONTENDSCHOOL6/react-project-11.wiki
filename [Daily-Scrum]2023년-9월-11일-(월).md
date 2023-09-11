@@ -35,8 +35,10 @@
 <br/>
 
 ### 🐻‍❄️김다인
-- Account 페이지 작업물 merge 하기
-- TVING ID 로그인 페이지 작업 논의하기
+- ✅ Account 페이지 작업물 merge 하기
+- ✅ Account 페이지에 미지원 서비스 안내 말풍선 및 애니메이션 추가
+- ✅ Account 페이지를 리액트 라우터에 추가
+- ✅ TVING ID 로그인 페이지 작업 논의하기
 
 <br/>
 
