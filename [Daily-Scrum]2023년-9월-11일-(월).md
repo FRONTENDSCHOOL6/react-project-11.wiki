@@ -48,8 +48,9 @@
 <br/>
 
 ### 🐻이송엽
--
--
+ - Account button 컴포넌트 수정
+ - TVING ID 로그인 페이지 작업 논의하기
+ - input 컴포넌트 구현
 
 <br>
 <br>
