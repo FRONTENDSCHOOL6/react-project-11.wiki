@@ -17,6 +17,7 @@
 * [2023년 9월 12일(화) - 1차 중간점검](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-12%EC%9D%BC(%ED%99%94)-%E2%80%90-1%EC%B0%A8-%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80-%EA%B2%B0%EA%B3%BC)
 
 ## ✔️ Daily Scrum
+### 🌱 1st week
 * [2023년 9월 04일(월)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-4%EC%9D%BC-(%EC%9B%94))
 * [2023년 9월 05일(화)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-5%EC%9D%BC-(%ED%99%94))
 * [2023년 9월 06일(수)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-6%EC%9D%BC-(%EC%88%98))
@@ -24,6 +25,8 @@
 * [2023년 9월 08일(금)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-8%EC%9D%BC-(%EA%B8%88))
 * [2023년 9월 09일(토)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-9%EC%9D%BC-(%ED%86%A0))
 * [2023년 9월 10일(일)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-10%EC%9D%BC-(%EC%9D%BC))
+
+### ☘️ 2nd week
 * [2023년 9월 11일(월)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-11%EC%9D%BC-(%EC%9B%94))
 * [2023년 9월 12일(화)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-12%EC%9D%BC-(%ED%99%94))
 * [2023년 9월 13일(수)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-13%EC%9D%BC-(%EC%88%98))
@@ -31,6 +34,8 @@
 * [2023년 9월 15일(금)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-15%EC%9D%BC-(%EA%B8%88))
 * [2023년 9월 16일(토)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-16%EC%9D%BC-(%ED%86%A0))
 * [2023년 9월 17일(일)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-17%EC%9D%BC-(%EC%9D%BC))
+
+### 🍀 3rd week
 * [2023년 9월 18일(월)]
 * [2023년 9월 19일(화)]
 * [2023년 9월 20일(수)]
@@ -38,6 +43,8 @@
 * [2023년 9월 22일(금)]
 * [2023년 9월 23일(토)]
 * [2023년 9월 24일(일)]
+
+### 🪴 final week
 * [2023년 9월 25일(월)]
 
 
