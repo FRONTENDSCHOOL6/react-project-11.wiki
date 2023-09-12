@@ -41,7 +41,7 @@
 - ❌ user 공통 submit button 컴포넌트 구현
 - ✅ 로그인, 회원가입 페이지 공통 체크박스(filled) 컴포넌트 구현
 - ✅ 1차 중간 점검 내용 wiki 등록하기
-- ✅ UserInfo 컴포넌트 수정(리액트 라우터 적용, CSS 추가) #49
+- ✅ UserInfo 컴포넌트 수정(리액트 라우터 적용, CSS 추가)
 
 <br/>
 
