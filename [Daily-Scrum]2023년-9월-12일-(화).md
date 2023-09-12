@@ -52,7 +52,7 @@
 
 ### 🐻이송엽
 - ✅ 이슈 사항 [#38](https://github.com/FRONTENDSCHOOL6/react-project-11/issues/38) 수정완료
-- ✅ input 컴포넌트 구현
+- ✅ 로그인 페이지 input 컴포넌트 구현
  
 
 
