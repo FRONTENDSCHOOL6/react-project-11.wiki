@@ -44,6 +44,10 @@
 - 🔜 메인 페이지 컨텐츠 태그별 이미지 슬라이드
   - 🔜 swiper로 슬라이드 구현
   - 🔜 키보드 접근성
+- 🔜 Footer 브랜드 바로가기, 그룹사 계열 바로가기 모달
+- 🔜 Header scroll 배경색 변경
+- 🔜 Header Search 
+- 🔜 Header Profile 모달
 
 <br/>
 
