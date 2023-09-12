@@ -39,8 +39,8 @@
 - ✅ 티빙 로그인 페이지 레이아웃 구현
 - ✅ 티빙 회원가입 페이지 레이아웃 구현
 - ❌ user 공통 submit button 컴포넌트 구현
-- 로그인, 회원가입 페이지 공통 체크박스(filled) 컴포넌트 구현
-- 1차 중간 점검 내용 wiki 등록하기
+- ✅ 로그인, 회원가입 페이지 공통 체크박스(filled) 컴포넌트 구현
+- ✅ 1차 중간 점검 내용 wiki 등록하기
 
 <br/>
 
@@ -62,6 +62,9 @@
 
 
 ## ⚙️ 회의 내용
+[2023년 9월 12일(화) ‐ 1차 중간점검](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-12%EC%9D%BC(%ED%99%94)-%E2%80%90-1%EC%B0%A8-%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80)
+
+<br>
 <br>
 
 
