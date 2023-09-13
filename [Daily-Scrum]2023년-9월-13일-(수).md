@@ -28,8 +28,11 @@
 <br/>
 
 ### 🐷강수현
--
-- 
+- Swiper 기능 구현
+  - ✅pagination 기능 구현
+  - ✅navigation 기능 구현
+  - ✅scrollbar 기능 구현
+- 🔜Subpage css 디테일 수정
 
 <br/>
 
