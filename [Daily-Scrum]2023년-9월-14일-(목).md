@@ -41,6 +41,7 @@
   - tving 로그인 페이지 마크업, CSS 구현
   - InputClear 컴포넌트 구현
   - 비밀번호 type 전환 컴포넌트 구현
+  - LoginButton 컴포넌트 구현
 - 2차 중간점검 회의록 작성
 
 <br/>
