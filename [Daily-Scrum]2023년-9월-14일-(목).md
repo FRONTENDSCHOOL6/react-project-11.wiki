@@ -36,6 +36,7 @@
 ### 🐻‍❄️김다인
 - 🔜 tving 로그인 페이지
   - 🔜 tving 로그인 기능 구현
+  - 🚨 중복 라우터 사용으로 인한 issue 해결 [#56](https://github.com/FRONTENDSCHOOL6/react-project-11/issues/56)
   - 🔜 tving 로그인 페이지 마크업, CSS 구현
 
 <br/>
