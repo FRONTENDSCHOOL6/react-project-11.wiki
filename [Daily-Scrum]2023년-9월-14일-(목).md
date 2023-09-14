@@ -67,10 +67,7 @@
 
 
 ## ⚙️ 회의 내용
-
-<br>
-
-- [2023년 9월 14일(목) ‐ 2차 중간점검](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-14%EC%9D%BC(%EB%AA%A9)-%E2%80%90-2%EC%B0%A8-%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80)
+[2023년 9월 14일(목) ‐ 2차 중간점검](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-14%EC%9D%BC(%EB%AA%A9)-%E2%80%90-2%EC%B0%A8-%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80)
 
 <br>
 <br>
