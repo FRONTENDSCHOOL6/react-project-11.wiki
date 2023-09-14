@@ -38,11 +38,11 @@
   - ✅ tving 로그인 기능 구현
   - ✅ 🚨 중복 라우터 사용으로 인한 issue 해결 [#56](https://github.com/FRONTENDSCHOOL6/react-project-11/issues/56)
   - ✅ 로딩중에 보여질 Spinner 컴포넌트 구현
-  - tving 로그인 페이지 마크업, CSS 구현
-  - InputClear 컴포넌트 구현
-  - 비밀번호 type 전환 컴포넌트 구현
-  - LoginButton 컴포넌트 구현
-- 2차 중간점검 회의록 작성
+  - 🔜 tving 로그인 페이지 마크업, CSS 구현
+  - 🔜 InputClear 컴포넌트 구현
+  - 🔜 비밀번호 type 전환 컴포넌트 구현
+  - 🔜 LoginButton 컴포넌트 구현
+- ✅ 2차 중간점검 회의록 작성
 
 <br/>
 
