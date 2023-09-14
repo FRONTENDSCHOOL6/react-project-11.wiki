@@ -52,7 +52,7 @@
 <br>
 
 2. **반드시 완성 후 배포? => ❌ No!❌**
-- 발표 직전에 배포하면 배포 시 예상치 못한 오류 발생으로 시간이 촉박하거나 기한을 맞추기 못 할 수 있음
+- 발표 직전에 배포하면 배포 시 예상치 못한 오류 발생으로 시간이 촉박하거나 기한을 맞추지 못 할 수 있음
 - GitHub에 중간중간 미리 배포해서 점검하기
 - netlify의 경우 GitHub 배포로 바로 배포 가능 + GitHub에 push 하기만 해도 netlify 배포에 바로 반영 됨.
 -  🔗 [배포 참고 링크](https://ko.vitejs.dev/guide/static-deploy.html#netlify-with-git)
