@@ -57,7 +57,7 @@
 ### 🐻이송엽
 - ✅ 이슈 사항 [#38](https://github.com/FRONTENDSCHOOL6/react-project-11/issues/38) 수정완료
 - ✅ 회원가입 페이지 input 컴포넌트 구현
-- 🔜  회원가입 페이지 마크업 
+- ✅ 회원가입 페이지 마크업 
 
 
 
