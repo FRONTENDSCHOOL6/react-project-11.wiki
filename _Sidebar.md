@@ -30,16 +30,16 @@
 
 ### ☘️ 2nd week
 * [2023년 9월 11일(월) - 08일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-11%EC%9D%BC-(%EC%9B%94))
-* [2023년 9월 12일(화) - 09일차✅](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-12%EC%9D%BC-(%ED%99%94))
+* [2023년 9월 12일(화) - 09일차 ✅](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-12%EC%9D%BC-(%ED%99%94))
 * [2023년 9월 13일(수) - 10일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-13%EC%9D%BC-(%EC%88%98))
-* [2023년 9월 14일(목) - 11일차✅](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-14%EC%9D%BC-(%EB%AA%A9))
+* [2023년 9월 14일(목) - 11일차 ✅](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-14%EC%9D%BC-(%EB%AA%A9))
 * [2023년 9월 15일(금) - 12일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-15%EC%9D%BC-(%EA%B8%88))
 * [2023년 9월 16일(토) - 13일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-16%EC%9D%BC-(%ED%86%A0))
 * [2023년 9월 17일(일) - 14일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-17%EC%9D%BC-(%EC%9D%BC))
 
 ### 🍀 3rd week
 * [2023년 9월 18일(월) - 15일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-18%EC%9D%BC-(%EC%9B%94))
-* [2023년 9월 19일(화) - 16일차✅](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-19%EC%9D%BC-(%ED%99%94))
+* [2023년 9월 19일(화) - 16일차 ✅](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-19%EC%9D%BC-(%ED%99%94))
 * [2023년 9월 20일(수) - 17일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-20%EC%9D%BC-(%EC%88%98))
 * [2023년 9월 21일(목) - 18일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-21%EC%9D%BC-(%EB%AA%A9))
 * [2023년 9월 22일(금) - 19일차](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BDaily-Scrum%5D2023%EB%85%84-9%EC%9B%94-22%EC%9D%BC-(%EA%B8%88))
