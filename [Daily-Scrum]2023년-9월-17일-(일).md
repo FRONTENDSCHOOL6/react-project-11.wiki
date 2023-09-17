@@ -36,7 +36,7 @@
 ### 🐻‍❄️김다인
 - ✅ tving 로그인 페이지
   - ✅ InputClear 컴포넌트 구현
-- 다음주 Daily Scrum 양식 추가
+- ✅ 다음주 Daily Scrum 양식 추가
 
 <br/>
 
