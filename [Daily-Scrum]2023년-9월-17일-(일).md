@@ -47,8 +47,10 @@
 <br/>
 
 ### 🐻이송엽
--
--
+- ✅ checkbox 컴포넌트 활용해 리스트 만들기
+- ✅ InputClear 컴포넌트 기능 넣기
+- ✅ PasswordVisibleButton 컴포넌트 기능 넣기
+- ✅ onBlur 함수 수정
 
 
 
