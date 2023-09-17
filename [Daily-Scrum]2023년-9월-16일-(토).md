@@ -48,7 +48,9 @@
 <br/>
 
 ### 🐻이송엽
-- ✅ 버튼 Component 구현
+- ✅ validation.js 분리
+- ✅ onBlur 함수 구현
+- 🔜 포켓호스트 테스트하기
 
 
 
