@@ -29,9 +29,9 @@
 <br/>
 
 ### 🐷강수현
-- 🔜seasonDescription,seasonRelease 데이터 가져오기
+- ✅seasonDescription,seasonRelease 데이터 가져오기
 - '최신화부터', '첫화부터' 버튼 정렬하기
-- videoPlayButton 구현
+- 🔜 videoPlayButton 구현
 
 <br/>
 
