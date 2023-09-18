@@ -28,8 +28,8 @@
 <br/>
 
 ### 🐷강수현
--
-- 
+- ✅ seasonThumbnail 데이터 불러오기
+- seasonDescription 크롤링
 
 <br/>
 
