@@ -38,6 +38,7 @@
 ### 🐻‍❄️김다인
 -  ✅ AuthProvider 컴포넌트 구현 
 -  ✅ ProtectProvider 컴포넌트 구현
+-  ✅ Spinner 컴포넌트 수정(스크롤 방지)
 
 <br/>
 
