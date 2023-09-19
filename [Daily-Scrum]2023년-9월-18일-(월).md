@@ -36,8 +36,8 @@
 <br/>
 
 ### 🐻‍❄️김다인
-- AuthProvider 컴포넌트 구현 
-- ProtectProvider 컴포넌트 구현
+-  ✅ AuthProvider 컴포넌트 구현 
+-  ✅ ProtectProvider 컴포넌트 구현
 
 <br/>
 
