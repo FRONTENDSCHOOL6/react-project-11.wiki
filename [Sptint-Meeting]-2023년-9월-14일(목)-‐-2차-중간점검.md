@@ -33,7 +33,7 @@
 
 <br>
 
-### 🩵 Teacher's Tip
+### 🩵 야무쌤's Tip
 - 회원 가입 후 바로 로그인 되어 특정 페이지로 이동 하는 기능이 필요하다면 Q&A 참고할 것 => 🔗 [링크](https://www.notion.so/AuthStore-1d73623898454bd887aa3add069ada33?pvs=4)
 
 <br>
@@ -45,7 +45,7 @@
 
 <br>
 
-### 🩵 Teacher's Tip
+### 🩵 야무쌤's Tip
 1. **🚨주의!**
 - 배포 후 특정 루트에 접근 시도할 경우, Page Not Found 오류 출력
 -  🔗 [해결 방안 링크](https://www.notion.so/vs-58d0d0f9798c4419a0713e032371ce5b#ff2f81e414204bd7aebf02733da94810)
