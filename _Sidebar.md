@@ -6,7 +6,7 @@
 * [커밋 컨벤션 Commit Convention](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%F0%9F%A7%A9-Commit-convention)
 
 ## 🚑 issue
-* [pocketbase 데이터 병합과 pockethost 데이터 이관](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5Bisssue%5D%F0%9F%9A%91-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%7C-pocketbase-%EB%8D%B0%EC%9D%B4%ED%84%B0-pockethost%EB%A1%9C-%EC%9D%B4%EA%B4%80-%EC%9D%B4%EC%8A%88)
+* [pocketbase 데이터 병합과 pockethost 데이터 이관](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5Bissue%5D%F0%9F%9A%91-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%7C-pocketbase-%EB%8D%B0%EC%9D%B4%ED%84%B0-pockethost%EB%A1%9C-%EC%9D%B4%EA%B4%80-%EC%9D%B4%EC%8A%88)
 * ['react-modal'과 'overflow:hidden' 이슈](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/react%E2%80%90modal%EA%B3%BC-overflow:-hidden-%EC%9D%B4%EC%8A%88)
 
 ## 🌟 Sprint Meeting
