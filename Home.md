@@ -18,4 +18,14 @@
 |---|---|---|---|
 |![강수현 프로필 사진](https://avatars.githubusercontent.com/u/128280528?v=4)|![김다인 프로필 사진](https://avatars.githubusercontent.com/u/105577805?v=4)|![유동균 프로필 사진](https://avatars.githubusercontent.com/u/103430498?v=4)|![이송엽 프로필 사진](https://avatars.githubusercontent.com/u/90172574?v=4)|
 
+<details>
+<summary>토글 접기/펼치기</summary>
+<div markdown="1">
+
+안녕
+
+</div>
+</details>
+
+
 
