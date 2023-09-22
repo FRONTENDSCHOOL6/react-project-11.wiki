@@ -65,7 +65,7 @@
 
 
 ## ⚙️ 회의 내용
-- 3차 중간점검 회의록
+- [3차 중간점검 회의록](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BSptint-Meeting%5D-2023%EB%85%84-9%EC%9B%94-19%EC%9D%BC(%ED%99%94)-%E2%80%90-3%EC%B0%A8-%EC%A4%91%EA%B0%84%EC%A0%90%EA%B2%80)
 
 <br>
 <br>
