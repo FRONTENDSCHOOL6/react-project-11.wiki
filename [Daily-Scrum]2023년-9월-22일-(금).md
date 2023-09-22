@@ -31,6 +31,7 @@
 ### 🐷강수현
 - 🔜css 스타일링 수정
 - ✅ movie component 분리 
+- 🔜 sesonDescription, seasonRelase 크롤링
 
 
 <br/>
