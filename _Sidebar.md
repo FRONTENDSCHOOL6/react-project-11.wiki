@@ -31,7 +31,7 @@
 * 로그인
 * 아이디찾기
 * 아이디찾기 결과
-* 회원탈퇴
+* [회원탈퇴](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BTest%5D-%ED%9A%8C%EC%9B%90%ED%83%88%ED%87%B4)
 
 
 ## 🚑 issue
