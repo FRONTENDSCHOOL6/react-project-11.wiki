@@ -5,6 +5,23 @@
 * [코딩 컨벤션 Cording Convention](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%F0%9F%A7%A9-Coding-convention)
 * [커밋 컨벤션 Commit Convention](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%F0%9F%A7%A9-Commit-convention)
 
+## 💻 Code Review
+### 강수현
+* 헤더(Main)
+* 서브페이지
+### 김다인
+* 로그인
+* 인증
+* 아이디 찾기
+* 회원탈퇴
+### 유동균
+* 메인
+* 검색
+* 푸터
+### 이송엽
+* 헤더(User)
+* 회원가입
+
 ## 🚑 issue
 * [pocketbase 데이터 병합과 pockethost 데이터 이관](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5Bissue%5D%F0%9F%9A%91-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%7C-pocketbase-%EB%8D%B0%EC%9D%B4%ED%84%B0-pockethost%EB%A1%9C-%EC%9D%B4%EA%B4%80-%EC%9D%B4%EC%8A%88)
 * ['react-modal'과 'overflow:hidden'](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5Bissue%5D-react%E2%80%90modal%EA%B3%BC-overflow:-hidden-%EC%9D%B4%EC%8A%88)
