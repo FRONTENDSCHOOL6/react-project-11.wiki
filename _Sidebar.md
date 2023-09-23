@@ -23,7 +23,7 @@
 * 계정선택
 * 회원가입
 
-## 🔍 Optimization
+## 🔍 Test & Optimization
 * 메인
 * 프로그램 정보
 * 계정 선택
