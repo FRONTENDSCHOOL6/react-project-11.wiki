@@ -11,7 +11,6 @@
 * 서브페이지
 ### 김다인
 * [로그인](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EA%B9%80%EB%8B%A4%EC%9D%B8-%E2%80%90-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
-* 인증
 * [아이디 찾기](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EA%B9%80%EB%8B%A4%EC%9D%B8-%E2%80%90-%EC%95%84%EC%9D%B4%EB%94%94-%EC%B0%BE%EA%B8%B0)
 * [회원탈퇴](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EA%B9%80%EB%8B%A4%EC%9D%B8-%E2%80%90-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 ### 유동균
