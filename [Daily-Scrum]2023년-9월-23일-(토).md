@@ -22,7 +22,7 @@
 <br>
 
 ### 🤝공통
-- README.md 작성
+- 🔜 README.md 작성
 -
 
 
@@ -41,7 +41,8 @@
 <br/>
 
 ### 🐻‍❄️김다인
-- README.md 작성
+- 🔜 README.md 작성
+- 🔜 코드 리뷰 작성
 
 
 <br/>
