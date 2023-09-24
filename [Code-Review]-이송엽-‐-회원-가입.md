@@ -262,4 +262,4 @@ function RegistModalBase({ isOpen = false, onClose = false, title, children }) {
 ---
 - react-router-dom, framer-motion 라이브러리를 사용하여 회원가입 완료 페이지를 구현하였다
 - useNavigate 훅을 사용하여 로그인 페이지로 이동하는 기능을 구현하였다.
-- framer-motion 라이브러리를 사용하여 이미지와 텍스트에 애니메이션 효과를 부였하다
+- framer-motion 라이브러리를 사용하여 이미지와 텍스트에 애니메이션 효과를 부여하였다
