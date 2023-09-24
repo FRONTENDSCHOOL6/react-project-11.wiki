@@ -16,7 +16,7 @@
 * [헤더(Main)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9C%A0%EB%8F%99%EA%B7%A0-%E2%80%90-%ED%97%A4%EB%8D%94(Main))
 * [메인](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9C%A0%EB%8F%99%EA%B7%A0-%E2%80%90-%EB%A9%94%EC%9D%B8)
 * [검색](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9C%A0%EB%8F%99%EA%B7%A0-%E2%80%90-%EA%B2%80%EC%83%89)
-* 푸터
+* [푸터](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9C%A0%EB%8F%99%EA%B7%A0-%E2%80%90-%ED%91%B8%ED%84%B0)
 ### 🐻 이송엽
 * 헤더(User)
 * 계정선택
