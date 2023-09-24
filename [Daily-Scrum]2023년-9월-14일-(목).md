@@ -28,7 +28,7 @@
 <br/>
 
 ### 🐷강수현
-- pocketBase에서 데이터 불러오기
+- 🔜 pocketBase에서 데이터 불러오기
 
 
 <br/>
