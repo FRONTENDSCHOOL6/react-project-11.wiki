@@ -48,4 +48,56 @@ const handleSearchInput = (event) => {
 ```
 
 # Search Page
-<img width="1697" alt="image" src="https://github.com/FRONTENDSCHOOL6/react-project-11/assets/103430498/0d6baf3a-31a0-462e-8bd2-93d5c17f2381">
+`https://taingeleven.netlify.app/search/유해진`
+<img width="1660" alt="image" src="https://github.com/FRONTENDSCHOOL6/react-project-11/assets/103430498/7a4b0ad5-040a-4569-9751-fcd27c476fef">
+
+```jsx
+const { searchResult } = useParams();
+
+// 생략...
+
+useEffect(() => {
+  let isMounted = true;
+  const abortController = new AbortController();
+  const { signal } = abortController;
+
+  async function fetchData() {
+    try {
+      const response = await pb.collection("tv").getList(
+        1,
+        50,
+        {
+          expand: "tag",
+          filter: `title?~'${searchResult}' || actor?~'${searchResult}' || creator?~'${searchResult}'`,
+        },
+        { signal }
+      );
+
+      const responseMovie = await pb.collection("movie").getList(
+        1,
+        50,
+        {
+          expand: "tag",
+          filter: `title?~'${searchResult}' || actor?~'${searchResult}' || creator?~'${searchResult}'`,
+        },
+        { signal }
+      );
+
+      if (isMounted) {
+        setData(response);
+        setMovieData(responseMovie);
+      }
+    } catch (error) {
+      throw new Error(error);
+    }
+  }
+
+  if (searchResult) fetchData();
+
+  return () => {
+    isMounted = false;
+    abortController.abort();
+  };
+}, [searchResult]);
+```
+
