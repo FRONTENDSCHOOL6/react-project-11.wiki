@@ -22,9 +22,9 @@
 <br>
 
 ### 🤝공통
-- 코드 리뷰 작성
+- ✅ 코드 리뷰 작성
 - README.md 작성
-- 발표 자료 작성
+- ✅ 발표 자료 작성
 - issue close 하기
 - project 날짜, 마일스톤 지정 하기
 - 한 줄 소감 적기 [(노션 링크)](https://www.notion.so/b7fbdb5ffabd48b891c19da2fdb4d702)
