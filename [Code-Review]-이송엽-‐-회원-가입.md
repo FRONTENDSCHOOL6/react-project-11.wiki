@@ -259,6 +259,8 @@ function RegistModalBase({ isOpen = false, onClose = false, title, children }) {
 
 ### 회원가입 완료페이지 
 
+![회원가입 완료](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/90172574/47e7e582-0343-4f87-868d-cc526f6bd5d6)
+
 ---
 - react-router-dom, framer-motion 라이브러리를 사용하여 회원가입 완료 페이지를 구현하였다
 - useNavigate 훅을 사용하여 로그인 페이지로 이동하는 기능을 구현하였다.
