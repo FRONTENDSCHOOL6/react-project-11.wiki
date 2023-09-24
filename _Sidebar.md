@@ -7,7 +7,7 @@
 
 ## 💻 Code Review
 ### 🐷 강수현
-* 프로그램 상세
+* [프로그램 상세](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EA%B0%95%EC%88%98%ED%98%84%E2%80%90-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%83%81%EC%84%B8)
 ### 🐻‍❄️ 김다인
 * [로그인](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EA%B9%80%EB%8B%A4%EC%9D%B8-%E2%80%90-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 * [아이디 찾기](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EA%B9%80%EB%8B%A4%EC%9D%B8-%E2%80%90-%EC%95%84%EC%9D%B4%EB%94%94-%EC%B0%BE%EA%B8%B0)
