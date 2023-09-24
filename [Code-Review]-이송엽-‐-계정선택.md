@@ -70,7 +70,8 @@ const AccountImage = {
 
 export default AccountImage;
 ```
-![image](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/90172574/3c832746-6e25-4dcd-8a34-f9ceb403e368)
+![image](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/90172574/9506dcaf-edf1-41a5-9997-d60681224931)
+
 
 
 
