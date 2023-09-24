@@ -13,7 +13,7 @@
 * [아이디 찾기](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EA%B9%80%EB%8B%A4%EC%9D%B8-%E2%80%90-%EC%95%84%EC%9D%B4%EB%94%94-%EC%B0%BE%EA%B8%B0)
 * [회원탈퇴](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EA%B9%80%EB%8B%A4%EC%9D%B8-%E2%80%90-%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 ### 🧞‍♂️ 유동균
-* 헤더(Main)
+* [헤더(Main)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9C%A0%EB%8F%99%EA%B7%A0-%E2%80%90-%ED%97%A4%EB%8D%94(Main))
 * 메인
 * 검색
 * 푸터
