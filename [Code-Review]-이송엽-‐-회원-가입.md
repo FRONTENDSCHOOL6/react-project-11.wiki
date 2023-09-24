@@ -152,6 +152,11 @@ export function EmailReg(email) {
 
 ### 체크박스 상태 관리
 ---
+
+![체크박스 전체동의](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/90172574/8e9366a0-212f-4dfe-8970-87ca842b8362)
+
+
+
 ```jsx
 ...
  const handleSnsInfo = () => {
@@ -220,6 +225,9 @@ const handleRegist = async (e) => {
 
 ### 모달창 구현
 ---
+
+![모달창 및 회원가입 완료](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/90172574/551f2811-06dc-455a-9a1b-1862f3df4bc5)
+
 
 ```jsx
 function RegistModalBase({ isOpen = false, onClose = false, title, children }) {
