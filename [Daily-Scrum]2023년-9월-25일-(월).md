@@ -59,7 +59,7 @@
 
 
 ## ⚙️ 회의 내용
-- 🔗 발표자료 : https://www.canva.com/design/DAFvXwj_9G0/LPpidrfVKb876IYg_sfsEA/edit
+- 🔗 발표자료 [링크](https://www.canva.com/design/DAFvXwj_9G0/LPpidrfVKb876IYg_sfsEA/edit)
 
 <br>
 
