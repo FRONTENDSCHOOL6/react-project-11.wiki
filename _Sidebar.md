@@ -19,9 +19,9 @@
 * [카테고리](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9C%A0%EB%8F%99%EA%B7%A0-%E2%80%90-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC)
 * [푸터](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9C%A0%EB%8F%99%EA%B7%A0-%E2%80%90-%ED%91%B8%ED%84%B0)
 ### 🐻 이송엽
-* 헤더(User)
-* 계정선택
-* 회원가입
+* [헤더(User)](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9D%B4%EC%86%A1%EC%97%BD-%E2%80%90-%ED%97%A4%EB%8D%94(User))
+* [계정선택](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9D%B4%EC%86%A1%EC%97%BD-%E2%80%90-%EA%B3%84%EC%A0%95%EC%84%A0%ED%83%9D)
+* [회원가입](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BCode-Review%5D-%EC%9D%B4%EC%86%A1%EC%97%BD-%E2%80%90-%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
 
 ## 🔍 Test & Optimization
 * [메인](https://github.com/FRONTENDSCHOOL6/react-project-11/wiki/%5BTest%5D-%EB%A9%94%EC%9D%B8)
