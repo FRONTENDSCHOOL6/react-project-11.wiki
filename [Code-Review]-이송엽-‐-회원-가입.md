@@ -43,6 +43,29 @@ export default RegistInputRef;
 
 <br>
 
+### 입력한 값이 없을 때 onBlur함수
+---
+
+```jsx
+  const handleBlur = (name) => {
+    const { username, passwordConfirm } = formState;
+
+    if (name === "username" && username === "") {
+      setUsernameInfo("입력한 값이 없어요");
+      setUsernameIsred(true);
+    }
+
+    if (name === "passwordConfirm" && passwordConfirm === "") {
+      setPwconfirmInfo("입력한 값이 없어요");
+      setPwConfirmIsred(true);
+    }
+  };
+```
+- 아이디와 패스워드, 패스워드 확인 필드가 비어있는데 사용자가 정보를 입력하지 않고 다른 곳으로 넘어간다면 경고 메시지를 표시하도록 상태를 변경하였다
+-  입력 값이 없음을 사용자에게 알려주도록 구현하였다
+
+<br>
+
 ### 유효성 검사 함수를  validation.js 으로 분리하여 적용
 ---
 ```js
@@ -124,28 +147,6 @@ export function EmailReg(email) {
           {usernameInfo}
         </p>
 ```
-<br>
-
-### 입력한 값이 없을 때 onBlur함수
----
-
-```jsx
-  const handleBlur = (name) => {
-    const { username, passwordConfirm } = formState;
-
-    if (name === "username" && username === "") {
-      setUsernameInfo("입력한 값이 없어요");
-      setUsernameIsred(true);
-    }
-
-    if (name === "passwordConfirm" && passwordConfirm === "") {
-      setPwconfirmInfo("입력한 값이 없어요");
-      setPwConfirmIsred(true);
-    }
-  };
-```
-- 아이디와 패스워드, 패스워드 확인 필드가 비어있는데 사용자가 정보를 입력하지 않고 다른 곳으로 넘어갔을 때 경고 메시지를 표시하도록 상태를 변경하였다
--  입력값이 없음을 사용자에게 알려주도록 구현하였다
 
 <br>
 
@@ -188,6 +189,7 @@ export function EmailReg(email) {
 <br>
 
 ### 회원가입 완료 및 실패 시 처리
+---
 ```jsx
 const handleRegist = async (e) => {
     e.preventDefault();
@@ -216,4 +218,48 @@ const handleRegist = async (e) => {
 
 <br>
 
+### 모달창 구현
+---
 
+```jsx
+function RegistModalBase({ isOpen = false, onClose = false, title, children }) {
+  useEffect(() => {
+    if (isOpen) {
+    document.body.style.overflow = "hidden";
+    }
+    return () => {
+      document.body.style.overflow = "auto";
+    };
+  }, [isOpen]);
+  return (
+    <ReactModal
+      isOpen={isOpen}
+      onClose={onClose}
+      ...
+      <header className={style.modal__header}>
+        <h1 className={style.modal__title}>{title}</h1>
+        <button
+          type="button"
+          className={style.modal__close__button}
+          onClick={onClose}
+          aria-label="Close"
+        >
+          <img src={closebutton} alt="닫기" />
+        </button>
+      </header>
+      <div className={style.modal__content}>{children}</div>
+    </ReactModal>
+  );
+}
+```
+- react-modal 라이브러리를 이용해서 서비스 이용약관, 개인정보 동의 안내 등의 정보를 담은 모달창을 구현하였다
+- RegistModalBase 컴포넌트를 만들고 children prop을 받아 재사용성 할 수 있도록 하였다
+
+<br>
+
+### 회원가입 완료페이지 
+
+---
+- react-router-dom, framer-motion 라이브러리를 사용하여 회원가입 완료 페이지를 구현하였다
+- useNavigate 훅을 사용하여 로그인 페이지로 이동하는 기능을 구현하였다.
+- framer-motion 라이브러리를 사용하여 이미지와 텍스트에 애니메이션 효과를 부였하다
