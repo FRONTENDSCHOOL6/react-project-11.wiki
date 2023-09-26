@@ -2,11 +2,12 @@
 
 # 🩵최종 점검🩵
 
+🧑‍💻 선생님께서 배포사이트를 보시며 수정할 점과 수정 방법을 알려주시는 방식으로 진행 되었습니다.
+
 🔗 [발표자료](https://www.canva.com/design/DAFvXwj_9G0/LPpidrfVKb876IYg_sfsEA/edit?ui=eyJHIjp7fX0)
 
 🔗 [배포사이트](https://taingeleven.netlify.app/)
 
-🧑‍💻 선생님께서 배포사이트를 보시며 수정할 점과 수정 방법을 알려주시는 방식으로 진행 되었습니다.
 
 <br>
 
@@ -35,7 +36,11 @@ className={`${style.password__visible} ${isVisibleClassName}`.trim()}
 ![01-2](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/105577805/0ed2ab80-e605-4ea4-9fd2-c7c5771203e7)
 
 <br>
+
+***
+
 <br>
+
 
 ###  🔍 대체 텍스트 중복
 
@@ -57,6 +62,14 @@ className={`${style.password__visible} ${isVisibleClassName}`.trim()}
 
 <br>
 <br>
+
+
+<br>
+
+***
+
+<br>
+
     
 ### 🔍 swiper 작동 버튼은 div 가 아닌 button
 
@@ -74,3 +87,5 @@ className={`${style.password__visible} ${isVisibleClassName}`.trim()}
 
 
  
+<br>
+<br>
