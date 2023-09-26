@@ -53,7 +53,7 @@ className={`${style.password__visible} ${isVisibleClassName}`.trim()}
 
 - 수정 방법
     - 제목에는 내용이 alt에는 표현이 들어가야함.
-    - alt를 빈문자로 설정
+    - alt를 빈문자로 설정.
  
 
 ![02-3](https://github.com/FRONTENDSCHOOL6/react-project-11/assets/105577805/0b6310ab-2db7-4027-b2d9-d246bbdf8983)
@@ -82,7 +82,7 @@ className={`${style.password__visible} ${isVisibleClassName}`.trim()}
 
 - 수정 방법
   - div를 button으로 바꾸면 수고가 덜 들어감.
-  - 코칭 제한 시간으로 코드 수정까지는 어려웠음
+  - 코칭 제한 시간으로 코드 수정까지는 어려웠음.
    
 
 
